@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- লিংকের প্রিভিউতে যে কাস্টম টাইটেল দেখাতে চান -->
+    <meta property="og:title" content="Enjoy Free Dating | World" />
+    
+    <!-- লিংকের প্রিভিউতে যে ছবি দেখাতে চান, তার লিংক এখানে বসাবেন -->
+    <meta property="og:image" content="https://i.ibb.co/your-image-link.jpg" />
+    
+    <!-- ডেসক্রিপশন -->
+    <meta property="og:description" content="Click to join now" />
+    <meta property="og:type" content="website" />
+
+    <title>Redirecting...</title>
+
+    <!-- এই কোডটি ভিজিটরকে সরাসরি আপনার সিপিএ লিংকে নিয়ে যাবে -->
+    <script type="text/javascript">
+        window.location.href = "আপনার_CPA_অফার_লিংক_এখানে_বসাবেন";
+    </script>
+</head>
+<body>
+    <p>If you are not redirected, <a href="আপনার_CPA_অফার_লিংক_এখানে_বসাবেন">click here</a>.</p>
+</body>
+</html>
